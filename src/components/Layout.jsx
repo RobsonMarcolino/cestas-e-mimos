@@ -202,7 +202,7 @@ const Layout = ({ children }) => {
 
             {/* Floating WhatsApp Button - Moved to Left */}
             <a
-                href="https://wa.me/5531987581510"
+                href="https://wa.me/5531987581510?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20cestas."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="fixed bottom-6 left-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 hover:shadow-xl transition-all duration-300 flex items-center justify-center group"
